@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: FORMULAS"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/FORMULAS"
+url: "https://github.com/landau-fund/FORMULAS"
+abstract: "Формулы, переменные, единицы измерения, примеры расчетов и границы выводов для открытого исследовательского каркаса."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: FORMULAS"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/FORMULAS"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
